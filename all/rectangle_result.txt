@@ -1,0 +1,2 @@
+Area = 60
+Perimeter = 34
