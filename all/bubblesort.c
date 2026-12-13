@@ -1,8 +1,8 @@
 #include <stdio.h>
 
 int main() {
-    int n;
-    printf("Enter the number of elelments: ");
+    int n = 0;
+    printf("Enter the number of elements: ");
     scanf("%d", &n);
     int arr[n];
     for (int i = 0; i < n; i++) {
